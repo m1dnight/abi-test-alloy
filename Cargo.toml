@@ -1,0 +1,9 @@
+[package]
+name = "abi"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+alloy = { version = "1.0.23", features = ["full", "signer-keystore"] }
+eyre = "0.6.12"
+tokio = { version = "1", features = ["full"] }
